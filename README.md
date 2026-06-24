@@ -1,8 +1,8 @@
-# 🌱 Energy Consumption Monitoring Application
+## Energy Consumption Monitoring Application
 
 A comprehensive real-time energy consumption monitoring system for personal computers, built with Python. This application tracks system power usage, analyzes energy consumption patterns, and provides intelligent recommendations for green computing optimization.
 
-## 📋 Features
+## Features
 
 ### Real-Time Monitoring
 - **Live System Metrics**: CPU usage, memory consumption, process activity
@@ -41,7 +41,7 @@ A comprehensive real-time energy consumption monitoring system for personal comp
 - **Historical Analysis**: Compares patterns across multiple sessions
 - **Peak Detection**: Identifies high-consumption periods
 
-## 🏗️ Architecture
+## Architecture
 
 ### Module Structure
 
@@ -115,7 +115,7 @@ Where:
 - Calculates carbon footprint
 - Provides sustainability scoring
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.7+
@@ -140,7 +140,7 @@ source venv/bin/activate # Linux/macOS
 pip install -r requirements.txt
 ```
 
-## 📊 Usage
+## Usage
 
 ### Basic Monitoring (60 seconds)
 ```bash
@@ -166,7 +166,7 @@ app = EnergyMonitoringApp(
 app.run()
 ```
 
-## 📈 Output Examples
+## Output Examples
 
 ### Console Report
 ```
@@ -174,25 +174,25 @@ app.run()
   ENERGY CONSUMPTION ANALYSIS REPORT
 ======================================================================
 
-📊 ENERGY CONSUMPTION SUMMARY
+ENERGY CONSUMPTION SUMMARY
 ----------------------------------------------------------------------
   Total Samples Collected: 30
   Monitoring Duration: 60s
   Sampling Interval: 2.0s
 
-  ⚡ Energy Consumed: 0.002150 kWh (7740.00 J)
-  📈 Average Power: 129.00W
-  🔺 Peak Power: 285.50W
-  🔻 Minimum Power: 85.20W
+   Energy Consumed: 0.002150 kWh (7740.00 J)
+   Average Power: 129.00W
+   Peak Power: 285.50W
+     Minimum Power: 85.20W
 
-📅 ENERGY PROJECTIONS
+ ENERGY PROJECTIONS
 ----------------------------------------------------------------------
   Daily Consumption: 3.096 kWh ($0.37)
   Annual Consumption: 1130.0 kWh ($135.60)
 
-💡 OPTIMIZATION RECOMMENDATIONS
+OPTIMIZATION RECOMMENDATIONS
 ----------------------------------------------------------------------
-  🔴 HIGH PRIORITY:
+  HIGH PRIORITY:
     • High CPU Utilization Detected
       └─ Average CPU usage is 65.3%, which is consuming significant power.
       └─ Est. Savings: 50W
@@ -205,7 +205,7 @@ app.run()
 - `energy_data/session_YYYYMMDD_HHMMSS.json` - Detailed session data
 - `energy_data/export_YYYYMMDD_HHMMSS.csv` - CSV export
 
-## 🎯 Numerical Integration: Simpson's Rule
+## Numerical Integration: Simpson's Rule
 
 ### Why Simpson's Rule?
 Simpson's Rule provides better accuracy than simpler methods (like trapezoidal rule) by fitting parabolas to the underlying data. For energy consumption estimation:
@@ -232,7 +232,7 @@ Energy ≈ (2/3) × [120 + 4(150) + 2(175) + 4(160) + 2(140) + 4(130) + 125]
        ≈ 2040 Joules ≈ 0.00567 kWh
 ```
 
-## 🌱 Green Computing Principles
+##  Green Computing Principles
 
 ### Sustainability Features
 1. **Carbon Footprint Tracking**
@@ -257,7 +257,7 @@ Energy ≈ (2/3) × [120 + 4(150) + 2(175) + 4(160) + 2(140) + 4(130) + 125]
 - **Sleep Management**: Maximize idle-state efficiency
 - **Hardware Optimization**: Improve base system efficiency
 
-## 📊 Data Export & Analysis
+##  Data Export & Analysis
 
 ### CSV Format
 ```csv
@@ -290,7 +290,7 @@ Timestamp,Power(W),CPU(%),Memory(%),Processes
 }
 ```
 
-## 🔐 System Requirements
+## System Requirements
 
 ### Minimum
 - Python 3.7+
@@ -302,7 +302,7 @@ Timestamp,Power(W),CPU(%),Memory(%),Processes
 - 500MB free disk space
 - Hardware supporting RAPL (for enhanced accuracy)
 
-## 📝 Example Workflows
+## Example Workflows
 
 ### Workflow 1: Daily Efficiency Audit
 ```python
@@ -326,10 +326,10 @@ logger = DataLogger()
 sessions = logger.get_session_list()
 analyzer = DataAnalyzer()
 # Load and compare multiple sessions
-# Identify patterns over time
+# Identify patterns over times
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### "Permission Denied" Errors
 - Run with administrator privileges
@@ -344,12 +344,12 @@ pip install --upgrade -r requirements.txt
 - Increase `sampling_interval` to 5.0 or higher
 - Reduce visualization generation frequency
 
-### Inaccurate Power Readings
+## Inaccurate Power Readings
 - Ensure system is idle before baseline measurement
 - Use hardware power meter for calibration
 - Adjust power coefficients in `system_monitor.py`
 
-## 📚 References
+## References
 
 ### Simpson's Rule Mathematics
 - **Source**: Numerical Analysis textbooks
@@ -361,7 +361,7 @@ pip install --upgrade -r requirements.txt
 - **Green Computing**: https://www.greencomputing.org/
 - **Carbon Footprint**: https://www.carbontrust.com/
 
-## 🤝 Contributing
+## Contributing
 
 Areas for enhancement:
 - Hardware power meter integration (RAPL, Kill-A-Watt)
@@ -371,11 +371,8 @@ Areas for enhancement:
 - Mobile app for remote monitoring
 - Advanced thermal analysis
 
-## 📄 License
 
-Open source for educational and research purposes.
-
-## 🎓 Educational Value
+## Educational Value
 
 This application demonstrates:
 1. **Numerical Integration**: Simpson's Rule implementation
@@ -386,7 +383,7 @@ This application demonstrates:
 6. **Green Computing**: Sustainability principles
 7. **Performance Optimization**: Software-level efficiency improvements
 
-## 🌐 Future Enhancements
+##  Future Enhancements
 
 - [ ] GPU power monitoring
 - [ ] Binary monitoring daemon
@@ -398,19 +395,6 @@ This application demonstrates:
 - [ ] Mobile application
 - [ ] Browser-based dashboard
 
-## ❓ FAQ
-
-**Q: How accurate are power estimates?**
-A: Estimates are within ±15% of actual consumption. Accuracy improves with calibration to known power measurements.
-
-**Q: Does monitoring affect system performance?**
-A: Minimal impact (<1% CPU). Sampling interval can be adjusted if needed.
-
-**Q: Can I monitor multiple computers?**
-A: Current version is single-system; multi-system monitoring planned for future release.
-
-**Q: What's the difference between estimated and actual power?**
-A: Estimates use system activity metrics; actual power requires hardware power meter.
 
 ---
 
